@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grafix : création graphique, flyers, affiches et catalogues professionnels.">
+  <title>Grafix | Studio créatif</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d1020;
+      color: white;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 7%;
+    }
+    .logo {
+      font-size: 27px;
+      font-weight: 900;
+      color: #a78bfa;
+    }
+    .hero {
+      padding: 85px 8%;
+      text-align: center;
+      background: linear-gradient(135deg,#171c39,#30205c);
+    }
+    .hero h1 {
+      font-size: clamp(36px,7vw,65px);
+      margin: 10px 0;
+    }
+    .hero p {
+      color: #c6c8d8;
+      line-height: 1.7;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 25px;
+      background: #8b5cf6;
+      color: white;
+      text-decoration: none;
+      border-radius: 9px;
+      font-weight: bold;
+    }
+    section { padding: 55px 8%; }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+      gap: 18px;
+    }
+    .service {
+      background: #191e35;
+      border: 1px solid #303653;
+      padding: 25px;
+      border-radius: 15px;
+    }
+    .service h3 { color: #b9a2ff; }
+    .service p { color: #c6c8d8; }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #aaa;
+      background: #090c18;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">GRAFIX.</div>
+  <span>Studio créatif</span>
+</header>
+
+<main>
+  <div class="hero">
+    <p>VOTRE CRÉATIVITÉ, NOTRE MISSION</p>
+    <h1>Donnez vie à vos idées.</h1>
+    <p>
+      Des créations graphiques professionnelles
+      pour développer votre image et votre entreprise.
+    </p>
+    <a class="button" href="#services">Découvrir nos services</a>
+  </div>
+
+  <section id="services">
+    <h2>Nos services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Flyers</h3>
+        <p>Des supports publicitaires pour vos activités.</p>
+      </div>
+      <div class="service">
+        <h3>Affiches</h3>
+        <p>Des visuels pour promouvoir vos événements.</p>
+      </div>
+      <div class="service">
+        <h3>Catalogues</h3>
+        <p>Présentez vos produits avec élégance.</p>
+      </div>
+      <div class="service">
+        <h3>Identité visuelle</h3>
+        <p>Construisez une image professionnelle.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="text-align:center">
+    <h2>Votre prochain projet commence ici.</h2>
+    <p>Contactez notre studio pour votre création.</p>
+    <a class="button" href="https://t.me/" target="_blank">
+      Nous contacter sur Telegram
+    </a>
+  </section>
+</main>
+
+<footer>
+  © 2026 Grafix Studio. Tous droits réservés.
+</footer>
+
+</body>
+</html>
